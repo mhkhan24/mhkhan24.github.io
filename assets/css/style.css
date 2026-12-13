@@ -179,3 +179,72 @@ p {
         flex-wrap: wrap;
     }
 }
+
+/* ==========================================================================
+   Added Dec 2026: hero, buttons, skill cards, case studies, footer
+   ========================================================================== */
+.sidebar-tagline { font-size: 0.9rem; color: #444444; text-align: center; margin: -1rem 0 1.25rem; }
+.sidebar-info-list a { word-break: break-all; }
+
+.hero { border-bottom: 1px solid var(--border-color); padding-bottom: 2rem; }
+.hero-kicker { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #555555; margin-bottom: 0.5rem; text-align: left; }
+.hero-title { font-family: var(--font-heading); font-size: 2.4rem; line-height: 1.15; margin-bottom: 1rem; }
+.hero-lead { font-size: 1.1rem; line-height: 1.6; text-align: left; }
+.availability { background: #f1f5fb; border-left: 4px solid #1f4e8c; padding: 0.75rem 1rem; text-align: left; }
+.availability i { color: #1f4e8c; margin-right: 0.35rem; }
+
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem; }
+.btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.6rem 1.1rem; border-radius: 4px; font-size: 0.95rem; font-weight: 600; text-decoration: none; border: 1px solid #1f4e8c; }
+.btn-primary { background: #1f4e8c; color: #ffffff; }
+.btn-primary:hover { background: #173b6a; }
+.btn-secondary { background: #ffffff; color: #1f4e8c; }
+.btn-secondary:hover { background: #f1f5fb; }
+
+.skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1rem; }
+.skill-box { border: 1px solid var(--border-color); border-radius: 6px; padding: 1rem 1.1rem; background: #ffffff; }
+.skill-box h4 { font-size: 1.05rem; margin-bottom: 0.4rem; }
+.skill-box p { font-size: 0.93rem; margin: 0; text-align: left; }
+
+.section-title.subsection { font-size: 1.8rem; margin-top: 2.5rem; }
+.case-study { border: 1px solid var(--border-color); border-left: 4px solid #1f4e8c; border-radius: 6px; padding: 1.1rem 1.25rem; margin-bottom: 1rem; background: #ffffff; }
+.case-study h3 { font-size: 1.2rem; margin-bottom: 0.6rem; }
+.case-study p { font-size: 0.97rem; margin-bottom: 0.5rem; text-align: left; }
+.case-study figure { margin: 0 0 0.75rem; }
+.case-study figure img { max-width: 100%; height: auto; border-radius: 4px; }
+.case-study figcaption { font-size: 0.85rem; color: #555555; }
+
+.simple-card { display: flex; gap: 1.5rem; border: 1px solid #dddddd; border-radius: 6px; padding: 1.25rem; margin-bottom: 1rem; background: #ffffff; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+.card-logo { width: 54px; height: 54px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; font-size: 1.6rem; color: #1f4e8c; }
+.card-logo img { width: 100%; height: 100%; object-fit: contain; }
+.card-body { flex-grow: 1; }
+.card-row { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.25rem 1rem; margin-top: 0.25rem; }
+.card-row h4 { font-size: 1.15rem; font-weight: 600; margin: 0; }
+.card-row > span { font-size: 0.9rem; color: #555555; }
+.card-sub { font-size: 0.95rem; color: #444444; margin: 0; text-align: left; }
+.card-date { font-weight: 500; }
+.card-bullets { margin-top: 0.75rem; font-size: 0.95rem; line-height: 1.6; }
+.card-bullets p { margin: 0 0 0.5rem; }
+
+.skill-group { margin-bottom: 1.5rem; }
+.skill-group h4 { font-size: 1.05rem; margin-bottom: 0.6rem; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.chips span { background: #eef2f7; color: #1f2937; border: 1px solid #d6dde8; padding: 0.3rem 0.7rem; border-radius: 4px; font-size: 0.88rem; }
+
+.contact-list p { text-align: left; margin-bottom: 0.6rem; }
+.contact-list i { width: 20px; color: #1f4e8c; }
+
+.site-footer { margin-top: auto; padding: 1.25rem 3rem; font-size: 0.85rem; color: #666666; border-top: 1px solid var(--border-color); }
+
+@media (max-width: 768px) {
+    .main-content-area { padding: 1.5rem 1.25rem; }
+    .hero-title { font-size: 1.9rem; }
+    .cv-wide-card { flex-direction: column; }
+    .cv-wide-card[style] { flex-direction: column !important; align-items: flex-start !important; }
+    .site-footer { padding: 1rem 1.25rem; }
+    .sidebar { padding: 1.25rem 1rem; }
+    .profile-container { width: 110px; height: 110px; margin-bottom: 0.75rem; }
+    .sidebar-name { font-size: 1.4rem; margin-bottom: 0.4rem; }
+    .sidebar-tagline { margin: 0 0 0.75rem; }
+    .sidebar-info-list { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1rem; font-size: 0.85rem; padding-top: 0.75rem; }
+    .skill-grid { grid-template-columns: 1fr; }
+}
